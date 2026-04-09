@@ -1,0 +1,7 @@
+com\example\rewardsapi\dto\MonthlyReward.class
+com\example\rewardsapi\service\RewardsService.class
+com\example\rewardsapi\dto\CustomerRewardsResponse.class
+com\example\rewardsapi\repository\TransactionRepository.class
+com\example\rewardsapi\model\Transaction.class
+com\example\rewardsapi\RewardsApiApplication.class
+com\example\rewardsapi\controller\RewardsController.class
